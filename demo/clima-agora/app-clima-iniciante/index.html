@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clima Agora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="app">
+
+      <div class="topo">
+        <div>
+          <p class="pequeno">Previsão do tempo</p>
+          <h1>Clima Agora</h1>
+        </div>
+
+        <div class="icone-topo">☁</div>
+      </div>
+
+
+      <div class="busca">
+        <input
+          type="text"
+          id="cidadeInput"
+          placeholder="Digite uma cidade"
+        >
+
+        <button id="buscarBotao">
+          Buscar
+        </button>
+      </div>
+
+
+      <p id="mensagem" class="mensagem">
+        Pesquise uma cidade para ver o clima.
+      </p>
+
+
+      <section id="resultado" class="resultado escondido">
+
+        <div class="cidade-area">
+          <div>
+            <p class="rotulo">Local</p>
+            <h2 id="nomeCidade"></h2>
+            <p id="dataAtual" class="data"></p>
+          </div>
+
+          <div id="iconeClima" class="icone-clima">
+            ☀
+          </div>
+        </div>
+
+
+        <div class="temperatura-area">
+
+          <div>
+            <span id="temperatura" class="temperatura">
+              0°
+            </span>
+
+            <p id="descricao" class="descricao">
+              Céu limpo
+            </p>
+          </div>
+
+          <div class="sensacao">
+            <span>Sensação</span>
+            <strong id="sensacao">0°C</strong>
+          </div>
+
+        </div>
+
+
+        <div class="detalhes">
+
+          <div class="detalhe-card">
+            <span class="icone">💧</span>
+
+            <div>
+              <p>Umidade</p>
+              <strong id="umidade">0%</strong>
+            </div>
+          </div>
+
+
+          <div class="detalhe-card">
+            <span class="icone">↝</span>
+
+            <div>
+              <p>Vento</p>
+              <strong id="vento">0 km/h</strong>
+            </div>
+          </div>
+
+
+          <div class="detalhe-card">
+            <span class="icone">🌡</span>
+
+            <div>
+              <p>Máxima</p>
+              <strong id="maxima">0°C</strong>
+            </div>
+          </div>
+
+
+          <div class="detalhe-card">
+            <span class="icone">❄</span>
+
+            <div>
+              <p>Mínima</p>
+              <strong id="minima">0°C</strong>
+            </div>
+          </div>
+
+        </div>
+
+
+        <section class="previsao-area">
+
+          <h3>Próximos dias</h3>
+
+          <div id="previsao" class="previsao"></div>
+
+        </section>
+
+      </section>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+FORCA DA QUÍMICA - PROJETO FRONT-END PARA INICIANTE
+
+Arquivos:
+- index.html
+- style.css
+- script.js
+
+O projeto possui:
+- menu inicial
+- tema de química
+- categorias
+- Elementos Químicos
+- Laboratório
+- Conceitos Básicos
+- Modo Misturado
+- palavras aleatórias
+- dicas
+- teclado virtual
+- suporte ao teclado do computador
+- desenho da forca
+- contador de erros
+- contador de vitórias
+- letras usadas
+- tela de vitória e derrota
+- botão para nova palavra
+- botão para voltar ao menu
+- layout responsivo
+
+COMO USAR
+
+1. Extraia a pasta.
+2. Abra index.html no navegador.
+3. Escolha uma categoria.
+4. Jogue normalmente.
+
+O código foi escrito de maneira simples para ser fácil de entender por quem está começando no front-end.

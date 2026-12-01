@@ -1,0 +1,12 @@
+CALCULADORA DE INICIANTE
+
+Arquivos:
+- index.html
+- style.css
+- script.js
+
+Como abrir:
+1. Extraia o ZIP.
+2. Abra o arquivo index.html no navegador.
+
+O JavaScript foi feito de propósito de forma simples para estudo.

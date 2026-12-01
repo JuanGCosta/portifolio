@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forca da Química</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <section id="menu" class="tela">
+      <div class="icone-menu">⚗</div>
+
+      <h1>Forca da Química</h1>
+
+      <p class="subtitulo">
+        Teste seus conhecimentos de química tentando descobrir as palavras.
+      </p>
+
+      <div class="menu-card">
+        <h2>Escolha uma categoria</h2>
+
+        <button onclick="comecarJogo('elementos')">
+          Elementos Químicos
+        </button>
+
+        <button onclick="comecarJogo('laboratorio')">
+          Laboratório
+        </button>
+
+        <button onclick="comecarJogo('conceitos')">
+          Conceitos Básicos
+        </button>
+
+        <button onclick="comecarJogo('misturado')">
+          Modo Misturado
+        </button>
+      </div>
+
+      <div class="como-jogar">
+        <h3>Como jogar</h3>
+        <p>
+          Escolha uma categoria e tente descobrir a palavra usando o teclado.
+          Você pode errar no máximo 6 vezes.
+        </p>
+      </div>
+    </section>
+
+
+    <section id="jogo" class="tela escondido">
+
+      <div class="topo-jogo">
+        <button class="botao-menu" onclick="voltarMenu()">
+          ← Menu
+        </button>
+
+        <div>
+          <h1>Forca da Química</h1>
+          <p id="nomeCategoria" class="categoria"></p>
+        </div>
+
+        <div class="placar">
+          Vitórias:
+          <span id="vitorias">0</span>
+        </div>
+      </div>
+
+
+      <section class="area-jogo">
+
+        <div class="lado-forca">
+
+          <div class="forca">
+            <div class="desenho">
+              <div class="base"></div>
+              <div class="poste"></div>
+              <div class="topo"></div>
+              <div class="corda"></div>
+
+              <div class="cabeca parte-corpo"></div>
+              <div class="corpo parte-corpo"></div>
+              <div class="braco-esquerdo parte-corpo"></div>
+              <div class="braco-direito parte-corpo"></div>
+              <div class="perna-esquerda parte-corpo"></div>
+              <div class="perna-direita parte-corpo"></div>
+            </div>
+          </div>
+
+          <div class="erros-box">
+            Erros:
+            <span id="erros">0</span>
+            / 6
+          </div>
+
+        </div>
+
+
+        <div class="lado-palavra">
+
+          <div class="dica-box">
+            <span class="rotulo">Dica</span>
+            <p id="dica"></p>
+          </div>
+
+          <div id="palavra" class="palavra"></div>
+
+          <p class="letras-usadas">
+            <strong>Letras usadas:</strong>
+            <span id="usadas">nenhuma</span>
+          </p>
+
+          <div id="mensagem" class="mensagem"></div>
+
+          <button id="reiniciar" class="reiniciar">
+            Nova palavra
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <section class="teclado-area">
+
+        <h2>Escolha uma letra</h2>
+
+        <div id="teclado" class="teclado"></div>
+
+      </section>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

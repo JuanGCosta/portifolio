@@ -1,0 +1,36 @@
+APP DE CLIMA - FRONT-END PARA INICIANTE
+
+Arquivos:
+- index.html
+- style.css
+- script.js
+
+O projeto possui:
+- busca por cidade
+- temperatura atual
+- sensação térmica
+- umidade
+- velocidade do vento
+- temperatura máxima e mínima
+- descrição do clima
+- ícone do clima
+- previsão dos próximos 5 dias
+- layout responsivo
+- tratamento de cidade não encontrada
+
+API utilizada:
+Open-Meteo
+
+Não é necessário criar conta ou usar chave de API.
+
+COMO ABRIR
+
+1. Extraia o ZIP.
+2. Abra o arquivo index.html.
+3. Digite uma cidade.
+4. Clique em Buscar.
+
+IMPORTANTE
+
+Para buscar o clima, o navegador precisa estar conectado à internet.
+O código foi mantido simples e separado em HTML, CSS e JavaScript.

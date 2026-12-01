@@ -1,0 +1,572 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  font-family: Arial, sans-serif;
+
+  background-color: #eaf4f4;
+  color: #1f2933;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 950px;
+
+  background-color: white;
+
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+  overflow: hidden;
+}
+
+.tela {
+  padding: 35px;
+}
+
+.escondido {
+  display: none;
+}
+
+
+/* MENU */
+
+#menu {
+  text-align: center;
+}
+
+.icone-menu {
+  width: 80px;
+  height: 80px;
+
+  margin: 0 auto 15px;
+
+  border-radius: 50%;
+
+  background-color: #0984e3;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 42px;
+}
+
+h1 {
+  margin: 0;
+
+  color: #1d3557;
+}
+
+.subtitulo {
+  color: #636e72;
+
+  max-width: 600px;
+
+  margin: 10px auto 30px;
+}
+
+.menu-card {
+  max-width: 500px;
+
+  margin: auto;
+
+  padding: 25px;
+
+  border-radius: 14px;
+
+  background-color: #f5f9fb;
+
+  border: 1px solid #dfe9ef;
+}
+
+.menu-card h2 {
+  margin-top: 0;
+}
+
+.menu-card button {
+  width: 100%;
+
+  margin-top: 10px;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: #0984e3;
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+.menu-card button:hover {
+  background-color: #0874c9;
+}
+
+.como-jogar {
+  max-width: 600px;
+
+  margin: 30px auto 0;
+
+  padding: 18px;
+
+  background-color: #eef8ff;
+
+  border-radius: 10px;
+
+  color: #4b5d67;
+}
+
+.como-jogar h3 {
+  margin-top: 0;
+
+  color: #1d3557;
+}
+
+
+/* JOGO */
+
+.topo-jogo {
+  display: grid;
+  grid-template-columns: 120px 1fr 120px;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding-bottom: 20px;
+
+  border-bottom: 1px solid #e0e6ea;
+}
+
+.topo-jogo h1 {
+  text-align: center;
+
+  font-size: 26px;
+}
+
+.categoria {
+  text-align: center;
+
+  margin: 5px 0 0;
+
+  color: #0984e3;
+
+  font-weight: bold;
+}
+
+.botao-menu {
+  border: none;
+
+  padding: 10px 14px;
+
+  border-radius: 7px;
+
+  background-color: #dfe6e9;
+  color: #2d3436;
+
+  cursor: pointer;
+}
+
+.botao-menu:hover {
+  background-color: #ced6d9;
+}
+
+.placar {
+  text-align: right;
+
+  font-weight: bold;
+
+  color: #636e72;
+}
+
+.area-jogo {
+  display: flex;
+
+  gap: 45px;
+
+  align-items: center;
+
+  padding: 25px 0;
+}
+
+.lado-forca {
+  width: 280px;
+}
+
+.lado-palavra {
+  flex: 1;
+}
+
+.forca {
+  width: 260px;
+  height: 290px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.desenho {
+  position: relative;
+
+  width: 220px;
+  height: 280px;
+}
+
+.base {
+  position: absolute;
+
+  width: 120px;
+  height: 8px;
+
+  left: 20px;
+  bottom: 10px;
+
+  background-color: #2d3436;
+}
+
+.poste {
+  position: absolute;
+
+  width: 8px;
+  height: 240px;
+
+  left: 65px;
+  bottom: 10px;
+
+  background-color: #2d3436;
+}
+
+.topo {
+  position: absolute;
+
+  width: 110px;
+  height: 8px;
+
+  left: 65px;
+  top: 30px;
+
+  background-color: #2d3436;
+}
+
+.corda {
+  position: absolute;
+
+  width: 4px;
+  height: 35px;
+
+  left: 171px;
+  top: 30px;
+
+  background-color: #2d3436;
+}
+
+.parte-corpo {
+  display: none;
+
+  position: absolute;
+}
+
+.cabeca {
+  width: 45px;
+  height: 45px;
+
+  border: 5px solid #e17055;
+
+  border-radius: 50%;
+
+  left: 151px;
+  top: 64px;
+}
+
+.corpo {
+  width: 5px;
+  height: 75px;
+
+  background-color: #e17055;
+
+  left: 171px;
+  top: 108px;
+}
+
+.braco-esquerdo {
+  width: 5px;
+  height: 60px;
+
+  background-color: #e17055;
+
+  left: 150px;
+  top: 115px;
+
+  transform: rotate(45deg);
+}
+
+.braco-direito {
+  width: 5px;
+  height: 60px;
+
+  background-color: #e17055;
+
+  left: 192px;
+  top: 115px;
+
+  transform: rotate(-45deg);
+}
+
+.perna-esquerda {
+  width: 5px;
+  height: 65px;
+
+  background-color: #e17055;
+
+  left: 150px;
+  top: 174px;
+
+  transform: rotate(40deg);
+}
+
+.perna-direita {
+  width: 5px;
+  height: 65px;
+
+  background-color: #e17055;
+
+  left: 192px;
+  top: 174px;
+
+  transform: rotate(-40deg);
+}
+
+.erros-box {
+  width: 180px;
+
+  margin: auto;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  text-align: center;
+
+  background-color: #fff3f0;
+
+  color: #d3543f;
+
+  font-weight: bold;
+}
+
+.dica-box {
+  background-color: #eef8ff;
+
+  border-left: 5px solid #0984e3;
+
+  padding: 15px;
+
+  border-radius: 8px;
+
+  margin-bottom: 30px;
+}
+
+.dica-box p {
+  margin: 5px 0 0;
+
+  font-size: 17px;
+}
+
+.rotulo {
+  font-size: 13px;
+
+  text-transform: uppercase;
+
+  font-weight: bold;
+
+  color: #0984e3;
+}
+
+.palavra {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin: 25px 0;
+}
+
+.letra-palavra {
+  width: 38px;
+  height: 45px;
+
+  border-bottom: 3px solid #2d3436;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 28px;
+
+  font-weight: bold;
+
+  text-transform: uppercase;
+}
+
+.letras-usadas {
+  color: #636e72;
+}
+
+.mensagem {
+  min-height: 35px;
+
+  margin-top: 20px;
+
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.vitoria {
+  color: #00a878;
+}
+
+.derrota {
+  color: #d63031;
+}
+
+.reiniciar {
+  margin-top: 10px;
+
+  padding: 11px 20px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: #1d3557;
+  color: white;
+
+  cursor: pointer;
+}
+
+.reiniciar:hover {
+  background-color: #29486f;
+}
+
+
+/* TECLADO */
+
+.teclado-area {
+  padding-top: 20px;
+
+  border-top: 1px solid #e0e6ea;
+}
+
+.teclado-area h2 {
+  text-align: center;
+
+  font-size: 18px;
+}
+
+.teclado {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  justify-content: center;
+}
+
+.teclado button {
+  width: 42px;
+  height: 42px;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #0984e3;
+  color: white;
+
+  font-size: 17px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.teclado button:hover {
+  background-color: #0874c9;
+}
+
+.teclado button:disabled {
+  background-color: #b2bec3;
+
+  cursor: not-allowed;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+
+  .tela {
+    padding: 20px;
+  }
+
+  .topo-jogo {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+  }
+
+  .botao-menu {
+    justify-self: start;
+  }
+
+  .placar {
+    text-align: center;
+  }
+
+  .area-jogo {
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+  .lado-forca {
+    width: 100%;
+  }
+
+  .forca {
+    margin: auto;
+  }
+
+  .lado-palavra {
+    width: 100%;
+  }
+
+  .palavra {
+    justify-content: center;
+  }
+
+  .letras-usadas,
+  .mensagem {
+    text-align: center;
+  }
+
+  .reiniciar {
+    display: block;
+
+    margin: 10px auto 0;
+  }
+}

@@ -1,0 +1,40 @@
+CONTROLE FINANCEIRO PESSOAL - NÍVEL INICIANTE/INTERMEDIÁRIO
+
+Arquivos:
+- index.html
+- style.css
+- script.js
+
+RECURSOS
+
+- Adicionar receitas
+- Adicionar despesas
+- Descrição
+- Valor
+- Categoria
+- Data
+- Saldo atual
+- Total de receitas
+- Total de despesas
+- Histórico
+- Filtro por tipo
+- Excluir lançamento
+- Resumo de gastos por categoria
+- Contador de lançamentos
+- Limpar todos os dados
+- Dados salvos com localStorage
+- Layout responsivo
+
+LOCALSTORAGE
+
+Os lançamentos ficam salvos no navegador.
+Se você fechar a página e abrir novamente, os dados continuam lá.
+
+COMO ABRIR
+
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Comece adicionando receitas e despesas.
+
+Este projeto já é um pouco mais evoluído que os anteriores,
+mas continua usando HTML, CSS e JavaScript puro.

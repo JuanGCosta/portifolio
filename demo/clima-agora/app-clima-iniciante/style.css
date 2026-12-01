@@ -1,0 +1,348 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  font-family: Arial, sans-serif;
+
+  background-color: #dfeaf3;
+  color: #1f2933;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+}
+
+.app {
+  background-color: white;
+
+  padding: 30px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.topo {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.pequeno {
+  margin: 0 0 4px;
+
+  color: #636e72;
+
+  font-size: 14px;
+}
+
+h1 {
+  margin: 0;
+
+  color: #1d3557;
+}
+
+.icone-topo {
+  width: 55px;
+  height: 55px;
+
+  border-radius: 14px;
+
+  background-color: #e8f4fc;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 28px;
+}
+
+.busca {
+  display: flex;
+
+  gap: 10px;
+}
+
+.busca input {
+  flex: 1;
+
+  padding: 13px;
+
+  border: 1px solid #bfcbd4;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+}
+
+.busca button {
+  padding: 13px 20px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: #0984e3;
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+.busca button:hover {
+  background-color: #0874c9;
+}
+
+.mensagem {
+  text-align: center;
+
+  color: #636e72;
+
+  margin: 20px 0 0;
+}
+
+.erro {
+  color: #d63031;
+}
+
+.escondido {
+  display: none;
+}
+
+.resultado {
+  margin-top: 25px;
+}
+
+.cidade-area {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 20px;
+
+  border-radius: 14px;
+
+  background-color: #eef7fc;
+}
+
+.rotulo {
+  margin: 0 0 5px;
+
+  color: #0984e3;
+
+  font-size: 12px;
+  font-weight: bold;
+
+  text-transform: uppercase;
+}
+
+.cidade-area h2 {
+  margin: 0;
+
+  font-size: 28px;
+
+  color: #1d3557;
+}
+
+.data {
+  margin: 5px 0 0;
+
+  color: #636e72;
+}
+
+.icone-clima {
+  font-size: 55px;
+}
+
+.temperatura-area {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin: 25px 0;
+}
+
+.temperatura {
+  font-size: 70px;
+
+  font-weight: bold;
+
+  color: #1d3557;
+}
+
+.descricao {
+  margin: 0;
+
+  color: #636e72;
+
+  font-size: 18px;
+}
+
+.sensacao {
+  padding: 15px 20px;
+
+  border-radius: 10px;
+
+  background-color: #f4f6f7;
+
+  text-align: center;
+}
+
+.sensacao span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #636e72;
+
+  font-size: 13px;
+}
+
+.sensacao strong {
+  font-size: 21px;
+}
+
+.detalhes {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 10px;
+}
+
+.detalhe-card {
+  min-height: 100px;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  background-color: #f5f7f8;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.detalhe-card .icone {
+  font-size: 25px;
+}
+
+.detalhe-card p {
+  margin: 0 0 5px;
+
+  color: #636e72;
+
+  font-size: 13px;
+}
+
+.detalhe-card strong {
+  color: #2d3436;
+}
+
+.previsao-area {
+  margin-top: 25px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #e0e6ea;
+}
+
+.previsao-area h3 {
+  margin-top: 0;
+}
+
+.previsao {
+  display: grid;
+
+  grid-template-columns: repeat(5, 1fr);
+
+  gap: 10px;
+}
+
+.dia-card {
+  padding: 13px 8px;
+
+  text-align: center;
+
+  border-radius: 10px;
+
+  background-color: #eef7fc;
+}
+
+.dia-card p {
+  margin: 0 0 8px;
+
+  font-size: 13px;
+
+  color: #636e72;
+}
+
+.dia-card .icone-dia {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 25px;
+}
+
+.dia-card strong {
+  color: #1d3557;
+}
+
+@media (max-width: 700px) {
+
+  .app {
+    padding: 20px;
+  }
+
+  .busca {
+    flex-direction: column;
+  }
+
+  .temperatura-area {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+
+  .detalhes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .previsao {
+    grid-template-columns: 1fr;
+  }
+
+  .dia-card {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .dia-card p,
+  .dia-card .icone-dia {
+    margin: 0;
+  }
+}

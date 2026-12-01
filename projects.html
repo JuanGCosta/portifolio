@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Projetos | Juan Costa</title>
+<meta content="Arquivo completo de projetos de Juan Costa: aplicações, plataformas, sites e projetos acadêmicos." name="description"/>
+
+<meta content="website" property="og:type"/>
+<meta content="Projetos | Juan Costa" property="og:title"/>
+<meta content="Aplicações, plataformas, jogos, sites e projetos acadêmicos construídos por Juan Costa." property="og:description"/>
+
+<meta content="assets/og-cover.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Juan Costa, página inicial" class="logo" href="index.html">JC</a>
+<nav aria-label="Navegação principal" class="main-nav">
+<a href="index.html#projetos">Projetos</a>
+<a href="index.html#sobre">Sobre</a>
+<a href="index.html#contato">Contato</a>
+<a class="nav-cta is-active" href="projects.html">Arquivo →</a>
+</nav>
+<div class="header-actions">
+<button aria-label="Alternar tema claro e escuro" class="theme-toggle" data-theme-toggle="" type="button">
+<svg class="icon-moon" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<svg class="icon-sun" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke-linecap="round"></path></svg>
+</button>
+<button aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu" class="nav-toggle" data-nav-toggle="" type="button">
+<svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"></path></svg>
+</button>
+</div>
+</div>
+<nav aria-label="Navegação mobile" class="mobile-nav" data-mobile-nav="" id="mobile-nav">
+<ul>
+<li><a href="index.html#projetos">Projetos</a></li>
+<li><a href="index.html#sobre">Sobre</a></li>
+<li><a href="index.html#contato">Contato</a></li>
+<li><a href="projects.html">Arquivo completo</a></li>
+</ul>
+</nav>
+</header>
+<main id="conteudo">
+<section class="projects-intro container">
+<div class="projects-intro-copy">
+<p class="eyebrow" data-reveal="">Arquivo de projetos</p>
+<h1 class="page-title projects-page-title" data-reveal="">Projetos que saíram da ideia e viraram código.</h1>
+<p class="page-lede" data-reveal="">
+          Aplicações, plataformas, sites e experimentos construídos para aprender fazendo. Use os filtros para explorar por categoria, tecnologia ou estágio do projeto.
+        </p>
+</div>
+<div class="projects-stats" data-project-stats="" data-reveal=""></div>
+</section>
+<div class="filter-bar">
+<div class="container filters-shell">
+<div class="filter-row">
+<div class="search-field">
+<svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3" stroke-linecap="round"></path></svg>
+<label class="visually-hidden" for="busca">Buscar projetos</label>
+<input autocomplete="off" data-search-input="" id="busca" placeholder="Buscar projeto, descrição ou tecnologia" type="search"/>
+</div>
+<div class="filter-actions">
+<label class="visually-hidden" for="ordenar">Ordenar projetos</label>
+<select class="sort-select" data-sort-select="" id="ordenar">
+<option value="destaque">Destaques primeiro</option>
+<option value="recentes">Mais recentes</option>
+<option value="antigos">Mais antigos</option>
+<option value="az">A → Z</option>
+<option value="status">Status</option>
+</select>
+<div aria-label="Visualização dos projetos" class="view-toggle" role="group">
+<button aria-label="Visualizar em grade" aria-pressed="true" class="view-btn is-active" data-view="grid" type="button">
+<svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="6" rx="1" width="6" x="4" y="4"></rect><rect height="6" rx="1" width="6" x="14" y="4"></rect><rect height="6" rx="1" width="6" x="4" y="14"></rect><rect height="6" rx="1" width="6" x="14" y="14"></rect></svg>
+</button>
+<button aria-label="Visualizar em lista compacta" aria-pressed="false" class="view-btn" data-view="compact" type="button">
+<svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" stroke-linecap="round"></path></svg>
+</button>
+</div>
+</div>
+</div>
+<div aria-label="Filtrar por categoria" class="category-row" data-category-filters="" role="group"></div>
+</div>
+</div>
+<section class="container projects-list">
+<div class="results-bar">
+<span aria-live="polite" data-results-count=""></span>
+<button class="clear-filters" data-clear-filters="" hidden="" type="button">Limpar filtros</button>
+</div>
+<div class="projects-grid" data-projects-grid=""></div>
+<div class="empty-state" data-empty-state="" hidden="">
+<p>Nenhum projeto encontrado</p>
+<p>Tente outra busca ou limpe os filtros.</p>
+<button class="btn btn-ghost" data-empty-clear="" type="button">Limpar filtros</button>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<p>© <span data-year=""></span> Juan Costa</p>
+<div class="footer-links">
+<a href="index.html#sobre">Sobre</a>
+<a href="https://jg-devv.netlify.app" rel="noopener" target="_blank">Projetos para clientes</a>
+<a href="mailto:juan.costaa75@gmail.com">Contato</a>
+</div>
+</div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/projects-page.js"></script>
+</body>
+</html>

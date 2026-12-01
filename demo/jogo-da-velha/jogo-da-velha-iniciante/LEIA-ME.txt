@@ -1,0 +1,31 @@
+JOGO DA VELHA - FRONT-END PARA INICIANTE
+
+Arquivos:
+- index.html
+- style.css
+- script.js
+
+O projeto possui:
+- menu inicial
+- nomes personalizados dos jogadores
+- modo para 2 jogadores
+- tabuleiro 3x3
+- alternância de turnos
+- identificação de vitória
+- identificação de empate
+- destaque da linha vencedora
+- placar de vitórias
+- contador de empates
+- botão Nova partida
+- botão Zerar placar
+- botão Voltar ao menu
+- layout responsivo
+
+COMO ABRIR
+
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Digite os nomes dos jogadores.
+4. Clique em Jogar.
+
+O JavaScript foi escrito de forma simples para estudo de quem está começando.

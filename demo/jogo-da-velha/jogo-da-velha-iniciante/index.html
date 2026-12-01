@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Velha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <section id="menu" class="tela">
+      <div class="logo-jogo">#</div>
+
+      <h1>Jogo da Velha</h1>
+
+      <p class="subtitulo">
+        Um jogo simples para duas pessoas.
+      </p>
+
+      <div class="menu-card">
+        <h2>Começar partida</h2>
+
+        <div class="campo">
+          <label for="jogador1">Jogador X</label>
+          <input type="text" id="jogador1" placeholder="Nome do jogador 1">
+        </div>
+
+        <div class="campo">
+          <label for="jogador2">Jogador O</label>
+          <input type="text" id="jogador2" placeholder="Nome do jogador 2">
+        </div>
+
+        <button id="botaoComecar">Jogar</button>
+      </div>
+
+      <div class="como-jogar">
+        <h3>Como jogar</h3>
+        <p>
+          Cada jogador escolhe uma casa por vez.
+          Quem completar uma linha com 3 símbolos iguais vence.
+        </p>
+      </div>
+    </section>
+
+
+    <section id="jogo" class="tela escondido">
+
+      <div class="topo-jogo">
+        <button id="voltarMenu" class="botao-secundario">
+          ← Menu
+        </button>
+
+        <div>
+          <h1>Jogo da Velha</h1>
+          <p id="turno" class="turno"></p>
+        </div>
+
+        <button id="zerarPlacar" class="botao-secundario">
+          Zerar placar
+        </button>
+      </div>
+
+
+      <div class="placar">
+
+        <div class="placar-card jogador-x">
+          <span id="nomeX">Jogador X</span>
+          <strong id="pontosX">0</strong>
+        </div>
+
+        <div class="placar-card empate-card">
+          <span>Empates</span>
+          <strong id="empates">0</strong>
+        </div>
+
+        <div class="placar-card jogador-o">
+          <span id="nomeO">Jogador O</span>
+          <strong id="pontosO">0</strong>
+        </div>
+
+      </div>
+
+
+      <div id="tabuleiro" class="tabuleiro">
+        <button class="casa" data-indice="0"></button>
+        <button class="casa" data-indice="1"></button>
+        <button class="casa" data-indice="2"></button>
+
+        <button class="casa" data-indice="3"></button>
+        <button class="casa" data-indice="4"></button>
+        <button class="casa" data-indice="5"></button>
+
+        <button class="casa" data-indice="6"></button>
+        <button class="casa" data-indice="7"></button>
+        <button class="casa" data-indice="8"></button>
+      </div>
+
+
+      <div id="mensagem" class="mensagem"></div>
+
+      <button id="novaPartida" class="nova-partida">
+        Nova partida
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

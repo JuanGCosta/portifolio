@@ -1,0 +1,427 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  font-family: Arial, sans-serif;
+
+  background-color: #eef2f5;
+  color: #1f2933;
+
+  padding: 25px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app {
+  width: 100%;
+  max-width: 1100px;
+
+  margin: auto;
+}
+
+.topo {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.mini {
+  margin: 0 0 4px;
+
+  color: #6c757d;
+
+  font-size: 14px;
+}
+
+h1 {
+  margin: 0;
+
+  color: #1d3557;
+}
+
+h2 {
+  margin-top: 0;
+
+  color: #2d3436;
+}
+
+.botao-limpar {
+  padding: 10px 15px;
+
+  border: 1px solid #d0d7dd;
+  border-radius: 8px;
+
+  background-color: white;
+  color: #555;
+
+  cursor: pointer;
+}
+
+.botao-limpar:hover {
+  background-color: #f2f4f5;
+}
+
+
+/* RESUMO */
+
+.resumo {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+.card {
+  padding: 22px;
+
+  border-radius: 14px;
+
+  background-color: white;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.card p {
+  margin: 0 0 8px;
+
+  color: #6c757d;
+}
+
+.card strong {
+  font-size: 28px;
+}
+
+.saldo {
+  border-top: 4px solid #0984e3;
+}
+
+.receita {
+  border-top: 4px solid #00b894;
+}
+
+.despesa {
+  border-top: 4px solid #d63031;
+}
+
+
+/* CONTEÚDO */
+
+.conteudo {
+  display: grid;
+
+  grid-template-columns: 380px 1fr;
+
+  gap: 20px;
+}
+
+.painel {
+  background-color: white;
+
+  padding: 22px;
+
+  border-radius: 14px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  color: #495057;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+
+  padding: 11px;
+
+  border: 1px solid #cfd8df;
+  border-radius: 8px;
+
+  background-color: white;
+
+  font-size: 15px;
+}
+
+.linha {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+}
+
+.botao-adicionar {
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: #0984e3;
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.botao-adicionar:hover {
+  background-color: #0874c9;
+}
+
+.mensagem {
+  min-height: 20px;
+
+  margin: 10px 0 0;
+
+  font-size: 14px;
+}
+
+.mensagem.erro {
+  color: #d63031;
+}
+
+.mensagem.sucesso {
+  color: #00a878;
+}
+
+
+/* HISTÓRICO */
+
+.historico-topo {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 15px;
+}
+
+.historico-topo h2 {
+  margin-bottom: 4px;
+}
+
+.historico-topo p {
+  margin: 0;
+
+  color: #6c757d;
+
+  font-size: 14px;
+}
+
+.historico-topo select {
+  padding: 9px;
+
+  border: 1px solid #cfd8df;
+  border-radius: 8px;
+
+  background-color: white;
+}
+
+.lista {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.item {
+  display: grid;
+
+  grid-template-columns: 1fr auto auto;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 13px;
+
+  border: 1px solid #e2e8ec;
+  border-radius: 10px;
+
+  background-color: #fafbfc;
+}
+
+.item-info strong {
+  display: block;
+
+  margin-bottom: 4px;
+}
+
+.item-info span {
+  color: #6c757d;
+
+  font-size: 13px;
+}
+
+.item-valor {
+  font-weight: bold;
+}
+
+.item-valor.receita {
+  color: #00a878;
+}
+
+.item-valor.despesa {
+  color: #d63031;
+}
+
+.botao-excluir {
+  width: 32px;
+  height: 32px;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #f1f3f4;
+  color: #555;
+
+  cursor: pointer;
+}
+
+.botao-excluir:hover {
+  background-color: #ffe3e3;
+  color: #c0392b;
+}
+
+.vazio {
+  padding: 35px;
+
+  text-align: center;
+
+  color: #8a959c;
+}
+
+
+/* CATEGORIAS */
+
+.categorias {
+  margin-top: 20px;
+}
+
+.categorias-topo p {
+  margin: -5px 0 20px;
+
+  color: #6c757d;
+}
+
+.categorias-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 12px;
+}
+
+.categoria-card {
+  padding: 16px;
+
+  border-radius: 10px;
+
+  background-color: #f5f7f8;
+}
+
+.categoria-card span {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #6c757d;
+
+  font-size: 13px;
+}
+
+.categoria-card strong {
+  color: #2d3436;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+  .conteudo {
+    grid-template-columns: 1fr;
+  }
+
+  .categorias-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  body {
+    padding: 15px;
+  }
+
+  .topo {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .resumo {
+    grid-template-columns: 1fr;
+  }
+
+  .linha {
+    grid-template-columns: 1fr;
+  }
+
+  .item {
+    grid-template-columns: 1fr auto;
+  }
+
+  .item-valor {
+    grid-column: 1;
+  }
+
+  .botao-excluir {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .historico-topo {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .categorias-grid {
+    grid-template-columns: 1fr;
+  }
+}
